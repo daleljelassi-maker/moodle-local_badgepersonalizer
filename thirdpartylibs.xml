@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<libraries>
+  <library>
+    <location>fonts/OpenSans-Bold.ttf</location>
+    <name>Open Sans Bold</name>
+    <version>2020</version>
+    <license>SIL OFL</license>
+    <licenseversion>1.1</licenseversion>
+  </library>
+</libraries>
